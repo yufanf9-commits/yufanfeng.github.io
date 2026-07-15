@@ -1,0 +1,17 @@
+{
+  "index.qmd": {
+    "index.html": "93b503d7"
+  },
+  "about.qmd": {
+    "about.html": "a5ef7681"
+  },
+  "contact.qmd": {
+    "contact.html": "e4dd8ba5"
+  },
+  "research.qmd": {
+    "research.html": "cb75e3d6"
+  },
+  "cv.qmd": {
+    "cv.html": "ca426555"
+  }
+}

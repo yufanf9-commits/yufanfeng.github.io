@@ -1,0 +1,15 @@
+{
+  "hash": "073d3fdcdca91e390499e496a9b1fd67",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"\"\npage-layout: full\n---\n\n::::: {.columns .hero-section}\n::: {.column width=\"35%\"}\n![](image/profile.jpg){fig-alt=\"Yufan Feng\" width=\"260\"}\n:::\n\n::: {.column width=\"65%\"}\n# Yufan Feng\n\n### PhD Student in Earth System Science\n\nDepartment of Geosciences\\\nAuburn University\n\n**Paleo • Climate • Fire • Organic Geochemistry**\n\nI study interactions among climate, wildfire, vegetation, and carbon cycling using organic geochemical proxies preserved in sediments and peatlands.\n:::\n:::::\n\n------------------------------------------------------------------------\n\n## Research Interests\n\n- Paleofire reconstruction\n- Organic geochemistry\n- Climate–fire–ecosystem interactions\n- Peatland carbon cycling\n- Molecular proxy development\n\n------------------------------------------------------------------------\n\n## Current Research\n\n::::::::: columns\n:::: {.column width=\"33%\"}\n::: research-card\n![](image/pah.png){fig-alt=\"PAH proxy research\"}\n\n### PAH Proxy Sensitivity\n\nEvaluating how climatic, ecological, and depositional conditions influence the interpretation of sedimentary PAH-based fire proxies.\n\n[Learn more →](research.qmd#pah-proxy-sensitivity)\n:::\n::::\n\n:::: {.column width=\"33%\"}\n::: research-card\n![](image/tannb.jpg){fig-alt=\"Peatland paleofire research\"}\n\n### Paleofire Reconstruction\n\nReconstructing Holocene fire, vegetation, and carbon-cycle dynamics from peatland sediment records.\n\n[Learn more →](research.qmd#paleofire-reconstruction)\n:::\n::::\n\n:::: {.column width=\"33%\"}\n::: research-card\n![](image/biomarker.png){fig-alt=\"Biomarker development research\"}\n\n### Novel Fire Proxy Development\n\nDeveloping microbial-derived biomarkers from pyrogenic organic matter as novel proxies for paleofire reconstruction.\n\n[Learn more →](research.qmd#novel-fire-proxy-development)\n:::\n::::\n:::::::::\n\n------------------------------------------------------------------------\n\n## Contact\n\n**Yufan Feng**\\\nDepartment of Geosciences\\\nAuburn University\n\n[Email](mailto:yf0001@auburn.edu) [GitHub](https://github.com/YOUR-USERNAME) ---\n\nThis is a Quarto website.\n\nTo learn more about Quarto websites visit <https://quarto.org/docs/websites>.\n\n\n::: {.cell}\n\n```{.r .cell-code}\n1 + 1\n```\n\n::: {.cell-output .cell-output-stdout}\n\n```\n[1] 2\n```\n\n\n:::\n:::\n\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
